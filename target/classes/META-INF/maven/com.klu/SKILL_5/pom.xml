@@ -31,11 +31,7 @@
       <version>5.7.1</version>
       <scope>test</scope>
     </dependency>
-    <dependency>
-    	<groupId>com.example</groupId>
-    	<artifactId>CO1_CRUD_DEMO</artifactId>
-    	<version>0.0.1-SNAPSHOT</version>
-    </dependency>
+    
     <dependency>
     	<groupId>com.klu</groupId>
     	<artifactId>Constructor-di</artifactId>
